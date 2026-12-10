@@ -15,7 +15,7 @@
   "dependencies": {
     "an-array-of-french-words": "^2.0.0",
     "vue": "^3.5.42",
-    "ws": "^8.22.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@types/node": "^24.13.3",
